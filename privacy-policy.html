@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Andy Terminal — Privacy Policy</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+        h1 { font-size: 1.8em; }
+        h2 { font-size: 1.3em; margin-top: 2em; }
+        p, li { font-size: 1em; }
+        a { color: #2E7D32; }
+        .updated { color: #888; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>The Andy Terminal — Privacy Policy</h1>
+    <p class="updated">Last updated: May 19, 2026</p>
+
+    <h2>Overview</h2>
+    <p>The Andy Terminal is a macOS financial terminal. Your privacy matters. This policy explains exactly what data the app stores, how it is used, and what — if anything — leaves your device.</p>
+
+    <h2>Data Stored On Your Device</h2>
+    <p>The following information is stored locally on your Mac using macOS UserDefaults and Keychain. It is never transmitted to any server or shared with any third party:</p>
+    <ul>
+        <li><strong>Watchlist</strong> — Your saved ticker symbols and personal buy prices.</li>
+        <li><strong>API keys</strong> — Your Finnhub, Hugging Face, and FRED API keys are stored in macOS UserDefaults (for display in Settings) and macOS Keychain (for secure storage). They are never sent anywhere except the respective third-party APIs you configured them for.</li>
+        <li><strong>Appearance preference</strong> — Light, Dark, or System mode.</li>
+        <li><strong>Selected ticker state</strong> — The last ticker you searched for, restored on next launch.</li>
+    </ul>
+    <p>All of the above lives exclusively on your device. Deleting the app removes it entirely.</p>
+
+    <h2>Network Requests</h2>
+    <p>The app makes outbound network requests solely to fetch financial data you requested. No user-identifying information is included in these requests. The data sources are:</p>
+    <ul>
+        <li><strong>Yahoo Finance</strong> — Real-time quotes, options chains, and price history. Accessed via public APIs; no account or credentials transmitted.</li>
+        <li><strong>Stooq</strong> — Index quotes as a fallback data source. Accessed via public CSV API; no credentials transmitted.</li>
+        <li><strong>SEC EDGAR</strong> — Financial statements (income statement, balance sheet, cash flow). Public API; no credentials transmitted. The app identifies itself with a generic User-Agent string per EDGAR's fair-access guidelines.</li>
+        <li><strong>Finnhub</strong> — Company news, earnings dates, and symbol search. Only contacted if you have configured a Finnhub API key in Settings.</li>
+        <li><strong>Hugging Face Inference API</strong> — FinBERT sentiment analysis on news headlines. Only contacted if you have configured a Hugging Face API token in Settings.</li>
+        <li><strong>FRED (Federal Reserve Economic Data)</strong> — Economic indicator data. Only contacted if you have configured a FRED API key in Settings.</li>
+        <li><strong>Wikipedia</strong> — Company overview text used in the Research tab. Accessed via the public MediaWiki API; no credentials transmitted.</li>
+        <li><strong>RSS feeds</strong> — 14 curated financial news sources, fetched to populate the News tab. No credentials transmitted.</li>
+    </ul>
+
+    <h2>Bug Reports (Optional, User-Initiated)</h2>
+    <p>The app includes an optional bug-reporting feature accessible via <strong>Help → Report a Bug…</strong> or <strong>Settings → Send Feedback</strong>. If you choose to submit a report, the following information is sent to <a href="https://web3forms.com" target="_blank">Web3Forms</a>, a third-party form-submission service:</p>
+    <ul>
+        <li>The description you typed</li>
+        <li>Your reply email address (only if you chose to provide one)</li>
+        <li>App version, macOS version, and a filtered subset of recent app log entries (only if you left the "Include diagnostic info" toggle on)</li>
+    </ul>
+    <p>This submission is always user-initiated — nothing is sent automatically. Web3Forms forwards the report to the developer's email. No data is retained by Web3Forms beyond message delivery. For details, see <a href="https://web3forms.com/privacy" target="_blank">Web3Forms Privacy Policy</a>.</p>
+
+    <h2>Subscriptions</h2>
+    <p>The Andy Terminal offers an auto-renewable subscription ($4.99/month) with a one-month free trial, processed entirely by Apple through the Mac App Store. We never see or handle your payment information. Subscription management is handled by Apple; see <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a> for details.</p>
+
+    <h2>Analytics and Tracking</h2>
+    <p>The Andy Terminal contains no analytics SDKs, crash reporters, advertising frameworks, or tracking tools of any kind. We do not collect usage statistics, telemetry, or behavioral data.</p>
+
+    <h2>Data Collection Summary</h2>
+    <p><strong>We collect no personal data.</strong> All app data (watchlist, API keys, preferences) is stored locally on your device and never leaves it, except for the optional user-initiated bug report described above.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>The Andy Terminal is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we update this privacy policy, we will post the revised version here with an updated date.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, please contact us at: <strong><a href="mailto:andy.x.meyers@gmail.com">andy.x.meyers@gmail.com</a></strong></p>
+
+    <p style="margin-top: 2em;"><a href="index.html">← Back to Support</a></p>
+</body>
+</html>

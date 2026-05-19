@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Andy Terminal — Support</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+        h1 { font-size: 1.8em; }
+        h2 { font-size: 1.3em; margin-top: 2em; }
+        h3 { font-size: 1.1em; margin-top: 1.5em; margin-bottom: 0.3em; }
+        p, li { font-size: 1em; }
+        a { color: #2E7D32; }
+        .contact { background: #f1f8f1; padding: 20px; border-radius: 12px; margin-top: 2em; }
+        .badge { display: inline-block; background: #2E7D32; color: white; font-size: 0.75em; font-weight: 600; padding: 2px 8px; border-radius: 20px; margin-left: 6px; vertical-align: middle; }
+    </style>
+</head>
+<body>
+    <h1>The Andy Terminal — Support</h1>
+    <p>The Andy Terminal is a professional-grade financial terminal for macOS. It gives you real-time market data, a full options chain, strategy calculators, and fundamental research tools — all in one window, with no brokerage account required.</p>
+
+    <h2>Features</h2>
+    <ul>
+        <li><strong>Options Chain</strong> — Live put/call chain with Black-Scholes delta, ARORC, P.OTM, Volume, and Open Interest. Best-match strike highlighted automatically.</li>
+        <li><strong>BPS / BCS Spreads</strong> — Bull Put Spread and Bear Call Spread view with Fibonacci support/resistance levels.</li>
+        <li><strong>Canadian Put Calculator</strong> — Compares buying a deep ITM call vs. selling a cash-secured put, showing RORC, ARORC, and the capital advantage of the strategy.</li>
+        <li><strong>Stock Replacement Calculator</strong> — Models the tax and cash-flow impact of rolling a stock + covered call into a LEAP.</li>
+        <li><strong>Markets Strip</strong> — Live quotes for S&amp;P 500, Dow 30, Nasdaq, Russell 2000, and VIX with intraday sparklines.</li>
+        <li><strong>Watchlist</strong> — Tracks your buy price and shows each stock's valuation zone (On Sale → Overpriced) with earnings warning dots.</li>
+        <li><strong>Financials</strong> — 10-year income statement, balance sheet, and cash flow charts pulled directly from SEC EDGAR. No API key required.</li>
+        <li><strong>Fundamentals</strong> — EPS growth, ROIC, debt analysis, Sticker Price, Margin of Safety, and a peer comparison table.</li>
+        <li><strong>News &amp; Sentiment</strong> — Company headlines via Finnhub + 14 RSS feeds, with FinBERT sentiment scoring on every headline.</li>
+        <li><strong>Economic Dashboard</strong> — Sahm Rule, Yield Curve, Consumer Sentiment, and more via FRED.</li>
+    </ul>
+
+    <h2>Getting Started</h2>
+    <p>The app works out of the box for market data and options — no account required. For the full experience, add these free API keys in <strong>Settings</strong>:</p>
+    <ul>
+        <li><strong>Finnhub</strong> <span class="badge">free</span> — finnhub.io — enables company news, earnings dates, and company name resolution.</li>
+        <li><strong>Hugging Face</strong> <span class="badge">free</span> — huggingface.co/settings/tokens — enables FinBERT sentiment on news headlines.</li>
+        <li><strong>FRED</strong> <span class="badge">free</span> — fred.stlouisfed.org/docs/api — enables the Economic Dashboard.</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Does the app require a brokerage account?</h3>
+    <p>No. All market data (quotes, options chains, price history) comes from Yahoo Finance, which is freely accessible without an account. Financial statements come from SEC EDGAR, also free and open to the public.</p>
+
+    <h3>Why does the options chain sometimes show dashes instead of prices?</h3>
+    <p>Market makers only quote options during regular trading hours (9:30 AM – 4:00 PM ET). Outside those hours, or for illiquid strikes, bid/ask/mark may be unavailable. Try again when the market is open, or select a more liquid expiration with higher open interest.</p>
+
+    <h3>Why is my delta different from what my broker shows?</h3>
+    <p>Delta is computed locally using the Black-Scholes model with Yahoo Finance's implied volatility. Brokers may use different models or live Greeks from an exchange feed. Small differences are expected, especially for deep ITM/OTM options or near expiration.</p>
+
+    <h3>The app is showing the wrong company name for my ticker. How do I fix it?</h3>
+    <p>Add a free Finnhub API key in <strong>Settings</strong>. The terminal will then resolve company names via Finnhub's symbol-search API whenever you type a query.</p>
+
+    <h3>How do I access the Economic Dashboard?</h3>
+    <p>Add a free FRED API key in <strong>Settings</strong>. Once configured, the Economic Dashboard appears in the Brief tab. It shows the Sahm Rule indicator, Yield Curve, Michigan Consumer Sentiment, Jobless Claims, and more.</p>
+
+    <h3>What is the Canadian Put strategy?</h3>
+    <p>The Canadian Put is a strategy where you buy a deep In-the-Money (ITM) call instead of selling a cash-secured put. Because a deep ITM call's extrinsic (time) value is equivalent to the premium of the same-strike put, you capture a similar income but with less capital at risk. The calculator compares the two side by side for every near-20-delta strike.</p>
+
+    <h3>Can I use the app on multiple Macs?</h3>
+    <p>Yes. Your subscription is tied to your Apple ID. Sign in with the same Apple ID on any Mac and use <strong>Restore Purchase</strong> on the paywall screen to unlock the app.</p>
+
+    <h3>How do I cancel my subscription?</h3>
+    <p>Subscriptions are managed entirely by Apple. Go to <strong>System Settings → Apple ID → Subscriptions</strong>, find The Andy Terminal, and tap <strong>Cancel Subscription</strong>. You can also manage it from the App Store app.</p>
+
+    <h3>How do I report a bug?</h3>
+    <p>Use <strong>Help → Report a Bug…</strong> from the menu bar, or go to <strong>Settings → Send Feedback</strong>. Both open an in-app form where you can describe the issue, attach diagnostic logs, and optionally provide a reply email. You can also email us directly using the address below.</p>
+
+    <h3>Is my financial data stored anywhere?</h3>
+    <p>No. The app fetches data on demand and stores nothing server-side. Your watchlist, API keys, and preferences are saved locally on your Mac only.</p>
+
+    <div class="contact">
+        <h2 style="margin-top: 0;">Contact Us</h2>
+        <p>Have a question, found a bug, or want to suggest a feature? Email us at:<br>
+        <strong><a href="mailto:andy.x.meyers@gmail.com">andy.x.meyers@gmail.com</a></strong></p>
+        <p style="margin: 0;">You can also use <strong>Help → Report a Bug…</strong> inside the app to send a report with optional diagnostic logs attached.</p>
+    </div>
+
+    <p style="margin-top: 2em;"><a href="privacy-policy.html">Privacy Policy</a></p>
+</body>
+</html>
